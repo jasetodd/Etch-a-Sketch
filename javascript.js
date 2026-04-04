@@ -1,7 +1,14 @@
 let container = document.querySelector(".container");
 
 function etchASketch() {
-  let num = prompt("Number of rows?", 0);
+  let num;
+  while (true) {
+    num = prompt("Number of rows?", 0);
+    if (num <= 100) {
+      break;
+    }
+    alert("No more than 100, please");
+  }
   let side = num * 16;
   for (let i = 0; i < side; i++) {
     let divSquare = document.createElement("div");
@@ -24,5 +31,6 @@ btn.addEventListener("click", () => {
 
 etchASketch();
 
-// change to num of square on side, rather than total squares
-// make it so all squares fit inside the container? flex shrink!?
+// 1. max input at 100
+// 2. change container space to remain the same.
+// 3. change so resize squares, not container
