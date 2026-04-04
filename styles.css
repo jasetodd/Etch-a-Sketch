@@ -17,18 +17,12 @@ body {
 .container {
   display: flex;
   background-color: black;
-  justify-content: space-between;
   margin: 2px;
-  max-height: 600px;
-  max-width: 600px;
+  height: 960px;
+  width: 960px;
   flex-wrap: wrap;
-  flex: 1 1 auto;
 }
 
 .box {
-  height: 32px;
-  width: 32px;
   background-color: blue;
-  margin: 2px;
-  flex-basis: auto;
 }

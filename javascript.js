@@ -9,10 +9,16 @@ function etchASketch() {
     }
     alert("No more than 100, please");
   }
-  let side = num * 16;
+  let size = 960 / num;
+  let side = num * num;
+
   for (let i = 0; i < side; i++) {
     let divSquare = document.createElement("div");
     divSquare.className = "box";
+
+    divSquare.style.width = `${size}px`;
+    divSquare.style.height = `${size}px`;
+
     container.appendChild(divSquare);
     divSquare.addEventListener("mouseenter", () => {
       divSquare.style.backgroundColor = "red";
