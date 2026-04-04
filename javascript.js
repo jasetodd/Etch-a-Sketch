@@ -1,5 +1,17 @@
 let container = document.querySelector(".container");
 
+function randomNum(max) {
+  return Math.floor(Math.random() * max + 1);
+}
+
+function randomColour() {
+  let r = randomNum(255);
+  let g = randomNum(255);
+  let b = randomNum(255);
+  return `rgb(${r}, ${g}, ${b})`;
+}
+
+console.log(randomColour());
 function etchASketch() {
   let num;
   while (true) {
@@ -21,7 +33,7 @@ function etchASketch() {
 
     container.appendChild(divSquare);
     divSquare.addEventListener("mouseenter", () => {
-      divSquare.style.backgroundColor = "red";
+      divSquare.style.backgroundColor = randomColour();
     });
   }
 }
