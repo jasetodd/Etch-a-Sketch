@@ -30,10 +30,14 @@ function etchASketch() {
 
     divSquare.style.width = `${size}px`;
     divSquare.style.height = `${size}px`;
+    divSquare.style.opacity = 1;
 
     container.appendChild(divSquare);
     divSquare.addEventListener("mouseenter", () => {
       divSquare.style.backgroundColor = randomColour();
+      if (divSquare.style.opacity > 0) {
+        divSquare.style.opacity -= 0.1;
+      }
     });
   }
 }
@@ -48,7 +52,3 @@ btn.addEventListener("click", () => {
 });
 
 etchASketch();
-
-// 1. max input at 100
-// 2. change container space to remain the same.
-// 3. change so resize squares, not container
